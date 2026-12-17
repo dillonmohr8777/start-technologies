@@ -657,4 +657,8 @@ export default {
   716: 'Elegir relés',
   717: 'Introduzca un sello DNSCrypt válido',
   718: 'Elija al menos un relé',
+  719: 'DNSSEC',
+  720: 'No comprobar',
+  721: 'Comprobar sin bloquear',
+  722: 'Exigir',
 } satisfies i18n

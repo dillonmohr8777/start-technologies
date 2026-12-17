@@ -657,4 +657,8 @@ export default {
   716: 'Wybierz przekaźniki',
   717: 'Wprowadź prawidłowy stempel DNSCrypt',
   718: 'Wybierz co najmniej jeden przekaźnik',
+  719: 'DNSSEC',
+  720: 'Nie sprawdzaj',
+  721: 'Sprawdzaj, nie blokuj',
+  722: 'Wymuszaj',
 } satisfies i18n

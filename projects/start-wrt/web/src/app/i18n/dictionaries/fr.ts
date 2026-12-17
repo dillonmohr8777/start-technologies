@@ -657,4 +657,8 @@ export default {
   716: 'Choisir des relais',
   717: 'Saisissez un tampon DNSCrypt valide',
   718: 'Choisissez au moins un relais',
+  719: 'DNSSEC',
+  720: 'Ne pas vérifier',
+  721: 'Vérifier sans bloquer',
+  722: 'Imposer',
 } satisfies i18n
